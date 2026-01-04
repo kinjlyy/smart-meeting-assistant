@@ -1,0 +1,17 @@
+Starting debug scan...
+
+Checking file: C:\Users\kinjal\Smart-Meeting-Assistant\frontend\.env
+File exists.
+Size: 0 bytes
+No BOM detected.
+Total lines: 1
+WARNING: STREAM_API_KEY not found.
+WARNING: STREAM_API_SECRET not found.
+
+Checking file: C:\Users\kinjal\Smart-Meeting-Assistant\frontend\public\.env
+File exists.
+Size: 0 bytes
+No BOM detected.
+Total lines: 1
+WARNING: STREAM_API_KEY not found.
+WARNING: STREAM_API_SECRET not found.
